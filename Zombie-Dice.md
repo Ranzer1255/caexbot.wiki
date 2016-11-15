@@ -16,3 +16,6 @@ A fun game to play with friends!
 * that player will call `!zombiedice roll` to draw and roll their hand
 * the player then may ether `roll` again or call `!zombiedice end` to end their turn and score
 * play continues until a winner is decided by the rules above.
+
+###Known bugs
+on a tie game Caex doesn't break the tie [issue #40](https://github.com/Sgmaniac1255/caexbot/issues/40)
