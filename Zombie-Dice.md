@@ -18,4 +18,4 @@ A fun game to play with friends!
 * play continues until a winner is decided by the rules above.
 
 ###Known bugs
-on a tie game Caex doesn't break the tie [issue #40](https://github.com/Sgmaniac1255/caexbot/issues/40)
+on a tie game Caex doesn't break the tie ([issue #40](https://github.com/Sgmaniac1255/caexbot/issues/40))
