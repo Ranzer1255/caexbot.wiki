@@ -1,4 +1,3 @@
-#Zombie Dice
 A fun game to play with friends!
 ###How to play with physical dice
 * draw 3 dice from the cup
